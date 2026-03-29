@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.env/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model outputs
+*.h5
+*.pkl
+*.hdf5
+
+# Dataset generated images
+dataset/
+
+# Results
+results.txt
+outputresult.txt
+
+# Label files (generated)
+*_label_*.txt
